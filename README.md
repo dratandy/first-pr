@@ -8,7 +8,7 @@ A simple Python greeter utility.
 python greeter.py Alice
 ```
 
-## Instalation
+## Installation
 
 No dependencies required — just Python 3.
 
